@@ -1,0 +1,16 @@
+{% load static %} 
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django Blog</title>
+<link rel="stylesheet" href="{% static 'blog/style.css' %}">  
+</head>
+<body>
+<header>
+<h1><a href="/">Django Blog</a></h1>
+<a href="{% url 'post_new' %}">New Post</a>
+</header>
+{% block content %}
+{% endblock %}
+</body>
+</html>
