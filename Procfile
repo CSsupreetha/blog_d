@@ -1,1 +1,1 @@
-web: gunicorn mlproject.wsgi
+web: gunicorn mysite.wsgi
